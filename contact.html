@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — ImpactOS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="brand-mark"></div>
+    <div class="brand-name">IMPACT<span class="os">OS</span></div>
+  </div>
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="solutions.html">Solutions</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="nav-cta">Connect</a>
+  </nav>
+  <div class="jsa-badge mono">POWERED BY <b>JSA&nbsp;RISING</b></div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<div class="mobile-nav" id="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="solutions.html">Solutions</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="page-hero">
+  <span class="eyebrow mono reveal">SCAN OR REACH OUT</span>
+  <h1 class="reveal">Let's connect</h1>
+  <p class="reveal">Whether you're a school, a startup, an NGO, or an investor — tell us what you're working on.</p>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="contact-wrap">
+    <div class="form-card reveal">
+      <div class="success-msg" id="cf-success">✅ Your email client should now be open with your message ready to send.</div>
+      <form id="contact-form">
+        <div class="field">
+          <label for="cf-name">Full Name</label>
+          <input id="cf-name" type="text" placeholder="Jane Doe" required>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" type="email" placeholder="jane@example.com" required>
+        </div>
+        <div class="field">
+          <label for="cf-org">Organization (optional)</label>
+          <input id="cf-org" type="text" placeholder="Your school, business, or NGO">
+        </div>
+        <div class="field">
+          <label for="cf-interest">Area of Interest</label>
+          <select id="cf-interest">
+            <option>Education &amp; E-Learning</option>
+            <option>Employment &amp; Skills Development</option>
+            <option>Business Advisory &amp; Growth</option>
+            <option>Agriculture &amp; Food Security</option>
+            <option>Healthcare Access</option>
+            <option>NGO &amp; Community Development</option>
+            <option>Digital Transformation</option>
+            <option>Funding &amp; Investment</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" placeholder="Tell us a bit about what you're working on..." required></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message</button>
+        <p class="form-note">This opens a prefilled email in your mail app — nothing is stored on this page.</p>
+      </form>
+    </div>
+
+    <div class="contact-info reveal">
+      <div class="info-item">
+        <div class="info-icon">✉️</div>
+        <div><h4>Email</h4><p>hello@jsarising.com</p></div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🌐</div>
+        <div><h4>Platform</h4><p>ImpactOS — the operating system for social impact &amp; economic development</p></div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🤝</div>
+        <div><h4>Network</h4><p>JSA Rising Business Network — Innovate · Empower · Impact</p></div>
+      </div>
+
+      <div style="margin-top:10px;">
+        <span class="tag mono">SCAN TO CONNECT</span>
+        <canvas id="qr-canvas" width="160" height="160" style="margin-top:12px;"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="pillar"><div class="pillar-icon">🤝</div><div><b>INNOVATE</b><span>We build smart solutions</span></div></div>
+    <div class="pillar"><div class="pillar-icon">👥</div><div><b>COLLABORATE</b><span>We work together</span></div></div>
+    <div class="pillar"><div class="pillar-icon">📈</div><div><b>EMPOWER</b><span>We empower lives</span></div></div>
+    <div class="pillar"><div class="pillar-icon">🎯</div><div><b>IMPACT</b><span>We create lasting impact</span></div></div>
+    <div class="foot-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="solutions.html">Solutions</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
